@@ -1,7 +1,3 @@
-
-
-# SD Card Detection and Error Handling
-
 ## Overview
 
 The SD card detection functionality in VexUF ensures that the system correctly handles the presence and absence of an SD card during runtime. This feature is essential for reliable data storage and retrieval. The functionality is managed through a combination of GPIO pin state checks and FATFS operations, with error handling mechanisms in place to address SD card issues.

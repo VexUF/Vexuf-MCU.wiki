@@ -104,9 +104,7 @@ while (1) {
 ```
 
 ### Sequence Diagram:
-
-![SDIO](https://github.com/user-attachments/assets/b5ffab16-e7f3-4ee5-b3c4-bff43043ed6c)
-
+![SDIO-2](https://github.com/user-attachments/assets/c6f1fb5a-db45-4e95-b517-fabf59a041a2)
 
 ### Conclusion
 This SD card detection and error handling mechanism ensures that VexUF can robustly manage SD card operations during runtime. By correctly identifying card insertion and removal events and providing a clear error handling strategy, the system remains reliable and responsive to user actions.
